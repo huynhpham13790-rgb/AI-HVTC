@@ -1,0 +1,22 @@
+[
+  "total_txns",
+  "num_sent",
+  "num_received",
+  "sent_recv_ratio",
+  "total_value_sent",
+  "total_value_received",
+  "avg_value_sent",
+  "avg_value_received",
+  "max_value_sent",
+  "max_value_received",
+  "unique_sent_to",
+  "unique_recv_from",
+  "unique_addr_ratio",
+  "lifetime_days",
+  "avg_time_between_txns",
+  "min_time_between_txns",
+  "balance_est",
+  "num_phishing_neighbors",
+  "phishing_neighbor_ratio",
+  "total_neighbors"
+]

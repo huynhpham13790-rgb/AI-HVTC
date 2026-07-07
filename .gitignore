@@ -1,0 +1,28 @@
+# Môi trường ảo Python
+venv/
+.venv/
+env/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# File dữ liệu KHỔNG LỒ (vượt giới hạn 100MB của GitHub)
+# MulDiGraph.pkl ~1.26 GB - đồ thị giao dịch Ethereum thô
+MulDiGraph.pkl
+# elliptic_txs_features.csv ~690 MB - đặc trưng Elliptic thô
+elliptic_txs_features.csv
+# data_processed.npz ~20 MB - dữ liệu tiền xử lý (tự sinh lại được)
+data_processed.npz
+
+# Báo cáo SAR sinh ra khi demo
+SAR_*.txt
+
+# File hệ điều hành
+.DS_Store
+Thumbs.db
+
+# Khoá API / bí mật
+.env
+*.key
